@@ -76,16 +76,16 @@
 ## v0.2.3 - 6/4/2022
 * Changed sort icons
 * Pokémon in Profile Card can now be selected as either normal or shiny
-* Locations highlighted due to active quest now blinks infinitely
+* ~~Locations highlighted due to active quest now blinks infinitely~~
 * Dock is now locked if you are inside the Battle Frontier
-* Some changes in the styles
+* ~~Some changes in the styles~~ Added in Official Fork
 * Castform now changes its form depending on the current weather
-* Sliggoo now also evolves if the weather is Thunderstorm
-* Fomantis, Tyrunt and Yungoos now evolves only at day
-* Gligar, Sneasel, Amaura and Alolan Rattata now evolves only at night
-* Cubone now evolves into Alolan Marowak only in Alola at night, this means Cubone can't evolve at day while the player is in Alola anymore
-* Cubone now evolves into Marowak only outside Alola regardless the time
-* Charjabug now evolves in areas with special magnetic field from Sinnoh, Unova and Kalos
+* ~~Sliggoo now also evolves if the weather is Thunderstorm~~ Added in Official Fork
+* ~~Fomantis, Tyrunt and Yungoos now evolves only at day~~ Added in Official Fork
+* ~~Gligar, Sneasel, Amaura and Alolan Rattata now evolves only at night~~ Added in Official Fork
+* ~~Cubone now evolves into Alolan Marowak only in Alola at night, this means Cubone can't evolve at day while the player is in Alola anymore~~ Added in Official Fork
+* ~~Cubone now evolves into Marowak only outside Alola regardless the time~~ Added in Official Fork
+* ~~Charjabug now evolves in areas with special magnetic field from Sinnoh, Unova and Kalos~~ Added in Official Fork
 
 ## v0.2.2 - 5/26/2022
 * Added Official fork updates (v0.9.4 and v0.9.5)
