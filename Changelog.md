@@ -58,18 +58,18 @@
 * Fixed shiny checkbox not working as intended in the Profile Card with the new update
 
 ## v0.2.4 - 6/14/2022
-* Added setting to increase the game width
+* ~~Added setting to increase the game width~~ Added in Official Fork
 * Pokémon shows their respective Rare Hold Item icon in the Pokédex
 * Battle Frontier now shows highest stage cleared before enter
 * Discord codes are now generic codes (check Codes page)
 * Rotom (discord) changed to Rotom (Crobat)
 * Some Unown letters from Discord codes changed
 * Pokedex width increased
-* Pokemon seen but not caught are more noticeable in the Pokédex (darkened and greyed out)
-* Added ID number to Pokémon list in the Profile menu
+* ~~Pokemon seen but not caught are more noticeable in the Pokédex (darkened and greyed out)~~ Added in Official Fork
+* ~~Added ID number to Pokémon list in the Profile menu~~ Added in Official Fork
 * Dock is now locked inside dungeons
 * Added Wimpod to the wild (check Egg exclusives page)
-* Pokémon list in Profile menu is now sorted by ID
+* ~~Pokémon list in Profile menu is now sorted by ID~~ Added in Official Fork
 * Shiny selection in Profile menu now working as intended
 * Removed flashing effect on highlighted locations (quests)
 
