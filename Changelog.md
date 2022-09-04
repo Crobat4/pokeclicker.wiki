@@ -3,11 +3,11 @@
 ## v0.2.11 - 8/3/2022
 * Added options to enable the use of Beast Balls (they can still be used if selected in ball selection)
 * Beast Balls won't be used with any other ball selected anymore
-* Hatchery: UI changes
+* ~~Hatchery: UI changes~~ Not yet
 * Game optimized on hatchery modal close
-* Hatchery stores Pokémon IDs instead names in the save file
+* ~~Hatchery stores Pokémon IDs instead names in the save file~~ Approved in Official, awaiting for update
 * Removed form names from Pokémon with alternate forms in battle
-* Both Nidoran's names changed to Nidoran♂ and Nidoran♀ respectively
+* ~~Both Nidoran's names changed to Nidoran♂ and Nidoran♀ respectively~~ Not yet
 * Fix: Pokémon in Safari not showing its gender
 * Fix: Fill hatchery button ignoring Pokérus filters
 
@@ -39,7 +39,7 @@
 * Nidoran(F) renamed to Nidoran♀
 * Pokédex optimized
 * Pokédex layout changed
-* "Hide shiny image" option moved from Pokédex to Settings
+* ~~"Hide shiny image" option moved from Pokédex to Settings~~ Reverted
 * Evolution Items layout changed
 * Setting to increase game width removed (Official fork added it)
 
@@ -100,10 +100,10 @@
 * Generic tooltip on locked bosses replaced by the actual requirement
 * Enigma Berry: Discord not required anymore but it requires to generate a Trainer ID (Menu > Save > Generate Trainer ID) *This probably killed discord integration but I don't really care*
 * Removed dungeon loot nerf if player's current region is 3 regions above the region where the selected dungeon is
-* ~~Pokéball (by type) menu is collapsed by default~~ 
+* Pokéball (by type) menu is collapsed by default
 * ~~Pikachu and Exeggcute now evolves into their alolan forms **only** inside Alola and into the normal ones **only** outside it~~ Added in Official Fork
 
 ## v0.1.0 - 4/28/2022
 * Dock added to Shortcuts window
-* ~~Pokeball selection added for each type~~ Temporarily disabled
+* Pokeball selection added for each type
 * Oak's Items loadouts increased from 3 to 6
