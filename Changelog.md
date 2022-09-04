@@ -6,7 +6,7 @@
 * ~~Hatchery: UI changes~~ Not yet
 * Game optimized on hatchery modal close
 * ~~Hatchery stores Pokémon IDs instead names in the save file~~ Approved in Official, awaiting for update
-* Removed form names from Pokémon with alternate forms in battle
+* ~~Removed form names from Pokémon with alternate forms in battle~~ Not yet
 * ~~Both Nidoran's names changed to Nidoran♂ and Nidoran♀ respectively~~ Not yet
 * Fix: Pokémon in Safari not showing its gender
 * Fix: Fill hatchery button ignoring Pokérus filters
