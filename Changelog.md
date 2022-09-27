@@ -54,7 +54,7 @@
 ## v0.2.8 - 7/22/2022 (22/7/2022)
 * Fix: Nidoran turning into MissingNo. if you have them in the hatchery prior the update
 
-## v0.2.7 - 7/22/2022
+## v0.2.7 - 7/22/2022 (22/7/2022)
 * Added Official fork updates (v0.9.8 and v0.9.9)
 * Added gender feature (just aesthetic, no gameplay changes around it)
 * Gender properties of Gen 1 - Gen 7 Pokémon, Meltan and Melmetal defined
