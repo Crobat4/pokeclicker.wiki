@@ -16,7 +16,7 @@ _Not working in the Official Fork_
 ![Rotom (Crobat)](https://raw.githubusercontent.com/Crobat4/pokeclicker/master-crobat/src/assets/images/pokemon/479.6.png)
 
 **CROBATISBASED**
-* A Crobat style Rotom! - (_It's actually Rotom (discord) in a disguise_)
+* A Crobat style Rotom! - (_It's actually Rotom (Discord) in a disguise_)
 
 **- - - - - - - - - - - - - - - - - - - -**
 
