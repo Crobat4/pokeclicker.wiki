@@ -1,5 +1,26 @@
 # Crobat Fork Changelog
 
+## v0.3.3 - 9/21/2022
+* Added setting to enable berries removed in Official v0.9.4
+* Added setting to enable a confirmation prompt before fighting against a Dungeon Boss
+* Fix: Shortcuts icons not working in Desktop build
+## v0.3.2 - 9/21/2022
+* Added Official update (v0.9.16)
+* Shortcuts: Container layout changed
+* Log Book and Damage Calculator moved to Shortcuts
+* Fix: Pinkan Electabuzz gender ratio
+## v0.3.1 - 9/20/2022
+* Added Official update (v0.9.15)
+* Added list of available Pokémon on routes (click on route name)
+* Added Poké Ball selection for Roaming and Dungeon Boss Pokémon
+* Misc tooltip changes (mostly replaced title html attribute with a tooltip)
+* Poké Ball menu: Layout changed
+* Pokédex: Pokémon sprite size increased (80x80 > 96x96)
+* Fix: Pinkan Nidoran, Pinkan Nidoking and Spiky-eared Pichu genders
+## v0.3.0 - 9/4/2022 ("Fork" moved to a properly forked repository)
+* Added Official updates (v0.9.10 - v0.9.14)
+* Notification text improved
+* Some updates temporarily reverted
 ## v0.2.11 - 8/3/2022
 * Added options to enable the use of Beast Balls (they can still be used if selected in ball selection)
 * Beast Balls won't be used with any other ball selected anymore
