@@ -10,7 +10,7 @@ _Also working in the Crobat Fork_
 ***
 
 # Crobat Fork Codes
-_Not working in the Official Fork_
+_Not working in the Official_
 ## Pokémon
 
 ![Rotom (Crobat)](https://raw.githubusercontent.com/Crobat4/pokeclicker/master-crobat/src/assets/images/pokemon/479.6.png)
