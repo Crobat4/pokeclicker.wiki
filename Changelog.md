@@ -1,5 +1,14 @@
 # Crobat Fork Changelog
 
+## v0.3.4 - 10/10/2022 (10/10/2022)
+* Added Official updates (v0.9.17 and v0.9.18)
+* Added draggable container for gems
+* Misc tooltips and settings text changes
+* Poké Balls: Container layout changed
+* Underground: Bomb now only works on uncleared tiles
+* Underground: Bomb energy cost increased
+* Jynx's sprites colors changed to match Gen 1/2 colors
+* Fix: Pinkan Butterfree and Ash's Butterfree gender types
 ## v0.3.3 - 09/21/2022 (21/09/2022)
 * Added setting to enable berries removed in Official v0.9.4
 * Added setting to enable a confirmation prompt before fighting against a Dungeon Boss
