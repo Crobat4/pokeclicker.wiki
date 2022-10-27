@@ -1,5 +1,19 @@
 # Crobat Fork Changelog
 
+## v0.3.6 - 10/24/2022 (24/10/2022)
+* Galar egg exclusives added to the wild
+* Battle Café: Spins recharges every two hours (max. 3)
+* Macro Cosmos Rose encounter rate reduced in Galar Energy Plant
+* Underground: Bomb changes reverted
+* Evolution Items: Misc layout changes
+## v0.3.5 - 10/22/2022 (22/10/2022)
+* Added Official updates (v.0.10.0 - Galar)
+* Route Pokémon list button moved to the right
+* Added Pokérus status to the route Pokémon list
+* Underground: Bomb cost reduced
+* Fix: Background not being clickable when draggable modal is open
+* Fix: Poké Ball not showing correctly in route Pokémon list
+* Fix: Missing berries previously removed in older Official updates
 ## v0.3.4 - 10/10/2022 (10/10/2022)
 * Added Official updates (v0.9.17 and v0.9.18)
 * Added draggable container for gems
