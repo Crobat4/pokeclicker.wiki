@@ -27,6 +27,26 @@ _& Murkrow_
 * Morelull (Alola Brooklet Hill, Lush Jungle) **[Minion][Requires 1 clear]**
 * Crabrawler (**Wandering**: Sitrus, Lum, Kee, Maranga, Liechi, Ganlon, Salac, Petaya, Apicot)
 * Wimpod (Alola Route 8, Poni Wilds and Poni Breaker Coast)
+## Galar
+* Toxel 
+* * Motostoke Riverbank, Stony Wilderness, Giant's Cap, Hammerlocke Hills **[Thunderstorm]**
+* * Bridge Field **[Clear, Rain, Thunderstorm]**
+* * Galar Route 7
+* Clobbopus 
+* * Circhester Bay
+* * Outer Spikemuth
+* Grapploct
+* * West Lake Axwell **[Clear, Overcast, Snow, Blizzard, Sunny, Sandstorm, Fog]**
+* * Lake of Outrage
+* * Circhester Bay
+* Dreepy
+* * Lake of Outrage **[Overcast, Thunderstorm, Fog]**
+* Drakloak
+* * Lake of Outrage **[Overcast, Rain, Thunderstorm, Fog]**
+* * Old Cemetery
+* Dragapult
+* * Old Cemetery **[Clear, Overcast, Rain, Thunderstorm, Snow, Sunny]**
+* * Three-Point Pass **[Clear, Overcast, Rain, Snow, Blizzard, Sunny, Fog]**
 
 ***
 
