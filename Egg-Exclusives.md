@@ -29,24 +29,24 @@ _& Murkrow_
 * Wimpod (Alola Route 8, Poni Wilds and Poni Breaker Coast)
 ## Galar
 * Toxel 
-* * Motostoke Riverbank, Stony Wilderness, Giant's Cap, Hammerlocke Hills **[Thunderstorm]**
-* * Bridge Field **[Clear, Rain, Thunderstorm]**
-* * Galar Route 7
+    * Motostoke Riverbank, Stony Wilderness, Giant's Cap, Hammerlocke Hills **[Thunderstorm]**
+    * Bridge Field **[Clear, Rain, Thunderstorm]**
+    * Galar Route 7
 * Clobbopus 
-* * Circhester Bay
-* * Outer Spikemuth
+    * Circhester Bay
+    * Outer Spikemuth
 * Grapploct
-* * West Lake Axwell **[Clear, Overcast, Snow, Blizzard, Sunny, Sandstorm, Fog]**
-* * Lake of Outrage
-* * Circhester Bay
+    * West Lake Axwell **[Clear, Overcast, Snow, Blizzard, Sunny, Sandstorm, Fog]**
+    * Lake of Outrage
+    * Circhester Bay
 * Dreepy
-* * Lake of Outrage **[Overcast, Thunderstorm, Fog]**
+    * Lake of Outrage **[Overcast, Thunderstorm, Fog]**
 * Drakloak
-* * Lake of Outrage **[Overcast, Rain, Thunderstorm, Fog]**
-* * Old Cemetery
+    * Lake of Outrage **[Overcast, Rain, Thunderstorm, Fog]**
+    * Old Cemetery
 * Dragapult
-* * Old Cemetery **[Clear, Overcast, Rain, Thunderstorm, Snow, Sunny]**
-* * Three-Point Pass **[Clear, Overcast, Rain, Snow, Blizzard, Sunny, Fog]**
+    * Old Cemetery **[Clear, Overcast, Rain, Thunderstorm, Snow, Sunny]**
+    * Three-Point Pass **[Clear, Overcast, Rain, Snow, Blizzard, Sunny, Fog]**
 
 ***
 
