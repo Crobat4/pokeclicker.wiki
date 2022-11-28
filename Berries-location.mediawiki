@@ -1,5 +1,7 @@
 Berries removed in Official v0.9.4.
 
+<b>Ignore weight column</b>
+
 <h1>Hoenn</h1>
 
 {| class="wikitable" style="margin:auto"
