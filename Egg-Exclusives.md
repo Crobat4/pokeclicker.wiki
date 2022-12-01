@@ -55,6 +55,7 @@ _& Murkrow_
 * Blitzle
 
 ## Not available since their dungeons doesn't exist in this game
+* Sunkern (Johto National Park)
 * Carnivine (Sinnoh Great Marsh)
 * Turtonator (Alola Blush Mountain)
 
